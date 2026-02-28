@@ -16,6 +16,19 @@ I lead development teams building scalable, production-grade systems. From **cry
 - 🔐 **Auth Systems**: OAuth 2.0 / OpenID Connect implementations
 - 📱 **Mobile**: SwiftUI iOS applications
 
+Senior Full-Stack Engineer with expertise in React, TypeScript, and Node.js. 
+Proven track record with 75+ GitHub repositories and 2,632+ contributions.
+
+🚀 Technical Leadership: Led development teams and architected scalable solutions
+🤖 AI/ML Specialist: Production deployments with TensorFlow and PyTorch  
+☁️ Cloud Expert: AWS, Docker, Kubernetes production experience
+📈 Open Source: Active contributor to major JavaScript and AI projects
+
+Available for senior IC roles, technical leadership, and remote opportunities.
+
+["GraphQL", "Kubernetes", "Microservices", "Machine Learning", 
+ "Deep Learning", "Computer Vision", "NLP"]
+
 ---
 
 ## 🛠️ Tech Stack
@@ -38,7 +51,7 @@ I lead development teams building scalable, production-grade systems. From **cry
 **Infrastructure & DevOps**  
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
 ![Kubernetes](https://img.shields.io/badge/Docker_Swarm-2496ED?style=flat&logo=docker&logoColor=white)
-![GitHub Actions](https://img.shields.
+
 
 
 ## 📈 Engineering Philosophy

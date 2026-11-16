@@ -1,70 +1,62 @@
-# 👋 Hi, I'm Ferit — Engineering Manager & Full-Stack Engineer
+# Hi, I'm Ferit 👋
 
-🏗️ **Engineering Manager** at [Art-of-Technology](https://github.com/art-of-technology)  
-🚀 Building **fintech**, **AI/ML**, and **SaaS** products in production  
-🌍 London, UK
+**Senior Full-Stack Engineer · AI products, developer tools & realtime systems**  
+London, UK
 
----
+I build scalable, production-grade products from the first prototype through to production: APIs, web and native apps, developer SDKs, and the infrastructure behind them. My background includes engineering management, technical leadership, system architecture, and mentoring developers.
 
-## 🧠 About Me
+My work spans fintech, AI/ML, and SaaS, with recent projects in AI-powered code review, personal context for AI agents, realtime infrastructure, and consumer apps.
 
-I lead development teams building scalable, production-grade systems. From **cryptocurrency payment gateways** to **AI-powered image & video generation platforms**, I architect and ship full-stack solutions end-to-end.
+## What I'm building
 
-- 🏦 **Fintech**: Crypto payment gateway (multi-chain, real-time transaction processing)
-- 🤖 **AI/ML**: AI-powered image & video generation platform, AI-powered Code Review tool (LLM + Qdrant vector search)
-- ⚙️ **Infrastructure**: Docker Swarm, Proxmox virtualization, Elasticsearch at scale
-- 🔐 **Auth Systems**: OAuth 2.0 / OpenID Connect implementations
-- 📱 **Mobile**: SwiftUI iOS applications
+### [Inkspect](https://inkspect.si) — AI code review
 
-Senior Full-Stack Engineer with expertise in React, TypeScript, and Node.js. 
-Proven track record with 75+ GitHub repositories and 2,632+ contributions.
+AI-powered code review tooling with a Rust engine, LLM integrations, GitHub integration, and optional repository context through Qdrant vector search. My work spans the review engine, cloud and self-hosted applications, and CI integration.
 
-🚀 Technical Leadership: Led development teams and architected scalable solutions
-🤖 AI/ML Specialist: Production deployments with TensorFlow and PyTorch  
-☁️ Cloud Expert: AWS, Docker, Kubernetes production experience
-📈 Open Source: Active contributor to major JavaScript and AI projects
+[Explore the open-source engine →](https://github.com/inkspect-code-review/inkspect-code-review-engine)
 
-Available for senior IC roles, technical leadership, and remote opportunities.
+### [Persova](https://persova.co) — Personal context for AI agents
 
-["GraphQL", "Kubernetes", "Microservices", "Machine Learning", 
- "Deep Learning", "Computer Vision", "NLP"]
+Building an editable persona from how someone works, writes, and makes decisions. Current work includes desktop, browser, and terminal collectors, local processing, and encrypted sync of distilled summaries.
 
----
+### [Pubb](https://pubb.io) — Realtime infrastructure
 
-## 🛠️ Tech Stack
+HTTP publishing and WebSocket delivery for notifications, chat, presence, and collaborative apps. My work includes client and server SDKs, Unity integration, and multiplayer and shared-canvas examples.
 
-**Languages**  
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-239120?style=flat&logo=csharp&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![Swift](https://img.shields.io/badge/Swift-FA7343?style=flat&logo=swift&logoColor=white)
+[Explore the SDKs →](https://github.com/pubbio)
 
-**Frontend**  
-![React](https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=black)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat&logo=nextdotjs&logoColor=white)
-![SwiftUI](https://img.shields.io/badge/SwiftUI-FA7343?style=flat&logo=swift&logoColor=white)
+### Ember — Connections around real places
 
-**Backend**  
-![.NET](https://img.shields.io/badge/.NET-512BD4?style=flat&logo=dotnet&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white)
+A venue-based social and dating product with location-aware rooms, realtime presence, matching, and tools for venue operators. Work spans the backend, web experience, and mobile apps.
 
-**Infrastructure & DevOps**  
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Docker_Swarm-2496ED?style=flat&logo=docker&logoColor=white)
+### AYNA — AI styling and virtual try-on
 
+A native SwiftUI app combining personal styling, wardrobe features, and virtual try-on. Recent work includes the iOS share extension, AI generation flows, and multilingual experiences.
 
+## Tools I work with
 
-## 📈 Engineering Philosophy
+| Area | Technologies |
+| --- | --- |
+| Languages | JavaScript, TypeScript, Rust, Swift, C#, Python |
+| Web & mobile | React, Next.js, SwiftUI, native iOS applications |
+| Backend & data | Node.js, .NET, GraphQL, PostgreSQL, Redis, Elasticsearch, Qdrant |
+| Infrastructure & DevOps | AWS, Docker, Docker Swarm, Kubernetes, Proxmox virtualization, CI/CD |
+| AI/ML | Machine Learning, Deep Learning, Computer Vision, NLP, TensorFlow, PyTorch, LLM integrations, vector search, semantic search |
+| Architecture & realtime | Microservices, event-driven systems, real-time transaction processing, WebSockets, SSE |
+| Authentication & security | OAuth 2.0, OpenID Connect, secret management, zero-trust approach |
 
-- **Microservices-first** architecture for scalability
-- **Event-driven** systems for real-time processing  
-- **Security by design** — proper secret management, zero-trust approach
-- **Mentor-first** leadership — growing junior developers into seniors
+Earlier work includes multi-chain cryptocurrency payment gateways, AI-powered image and video generation platforms, OAuth 2.0 / OpenID Connect authentication systems, and Elasticsearch at scale.
 
----
+## How I work
 
-## 📫 Get in Touch
+- Own the whole path from product decisions to deployment and maintenance.
+- Choose architecture around the problem and the team's needs, including microservices and event-driven systems where they fit.
+- Practice security by design: privacy, access control, proper secret management, and failure handling.
+- Keep systems understandable through clear APIs, useful tests, and documentation.
+- Take a mentor-first approach to technical leadership, helping junior developers grow into senior engineers through mentoring and thoughtful code review.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/feritarslan)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)](https://github.com/redoh)
-```
+## Let's connect
+
+Open to senior IC / full-stack engineering roles and remote opportunities. Interested in open source, developer tooling, and practical AI/ML applications.
+
+[LinkedIn](https://linkedin.com/in/feritarslan) · [GitHub](https://github.com/redoh)
